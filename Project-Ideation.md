@@ -27,7 +27,7 @@ Achieve pre-data staging of the files using the nextcloud file storage and explo
 * The future use cases be for the system will be to predict the previously uploaded file by the user during the experiment creation
 
 # Technologies
-Apache Airavata technology stack
-Nextcloud
-Keycloak
-Languages: Java and PHP
+Apache Airavata technology stack \
+Nextcloud \
+Keycloak \
+Languages: Java and PHP 
