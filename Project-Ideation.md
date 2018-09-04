@@ -25,3 +25,9 @@ Achieve pre-data staging of the files using the nextcloud file storage and explo
 * The advanced proposal of this project will be targeted to reduce the data movement between the compute resources and local airavata file server. This will in-turn reduce the data transfers from the compute resources and airavata server leading to improve the design of the system to make it a less error prone model with the minimal data movement 
 
 * The future use cases be for the system will be to predict the previously uploaded file by the user during the experiment creation
+
+# Technologies
+Apache Airavata technology stack
+Nextcloud
+Keycloak
+Languages: Java and PHP
