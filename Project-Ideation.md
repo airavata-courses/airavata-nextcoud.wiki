@@ -15,6 +15,8 @@ Achieve pre-data staging of the files using the nextcloud file storage and explo
 
 * As a user I will be able to see the input and output files from the Storage interface UI of the client application
 
+# Napkin Drawing
+
 # Value Proposition
 
 * The central strength of the project lies in pre-fetching of the already uploaded file to the nextcloud. The user will be able to see the file and select the file that he has already been uploaded with the new option of the pre-upload. He would not have to re-upload the file again and would be able to select the file that has already been uploaded. 
