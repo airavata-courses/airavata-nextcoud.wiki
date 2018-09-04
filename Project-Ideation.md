@@ -16,6 +16,7 @@ Achieve pre-data staging of the files using the nextcloud file storage and explo
 * As a user I will be able to see the input and output files from the Storage interface UI of the client application
 
 # Napkin Drawing
+![Napkin Drawing Nextcloud-Airavata](https://github.com/airavata-courses/airavata-nextcoud/blob/master/Napkin_PreDataStage_Nextcloud.png)
 
 # Value Proposition
 
