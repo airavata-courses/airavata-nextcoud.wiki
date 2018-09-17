@@ -7,10 +7,10 @@
 * The following pull requests achieve the step 1 in the client code of the project
 
   1> UI for prestage upload in seagrid-rich-client \
-     https://github.com/airavata-courses/airavata-nextcoud/pull/10 \
+     https://github.com/airavata-courses/airavata-nextcoud/pull/10 
 
   2> Backend changes for Pre-FileUpload option \
-     https://github.com/airavata-courses/airavata-nextcoud/pull/12 \
+     https://github.com/airavata-courses/airavata-nextcoud/pull/12 
 
 
 ## Nextcloud 
