@@ -31,9 +31,8 @@ Since there are some complicated tasks to test this we have added the demo at th
 
 https://drive.google.com/file/d/1-2qMk18Mj2OmGJ2ShuI7hDBEEmkD1sFf/view?usp=sharing
 
-# Generate the application
-	1. Build the latest copy of the master branch of Apache Airavata
-	2. Go to jamberoo-libs directory and execute mvn_install_libs.sh
-	3. Execute `mvn -P update-deployment clean package` command from the top level of the repo
+1. Build the latest copy of the master branch of Apache Airavata
+2. Go to jamberoo-libs directory and execute mvn_install_libs.sh
+3. Execute `mvn -P update-deployment clean package` command from the top level of the repo
 
 
