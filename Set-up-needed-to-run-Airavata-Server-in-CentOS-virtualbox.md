@@ -12,6 +12,7 @@
 
 3. Once the machine is up, navigate to correct folder: /home/pga/master-deployment/api-orchestrator/apache-airavata- 
    server/bin and run the script.
+       
        to run: ./airavata-server-start.sh -d api-orch
 
        to stop: ./airavata-server-stop.sh -f api-orch
