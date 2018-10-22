@@ -12,6 +12,9 @@ We will try to focus on improvising this and follow another approach that will l
 
 The external drive has been added in nextcloud and the users can upload the files to the external drive, we have used the jetstream instance as the external drive.
 
+Flow Diagram:
+![](https://github.com/airavata-courses/airavata-nextcoud/blob/karan_develop/Nextcloud%20File%20Storage.png)
+
 This can be tested at the following link.
 
 http://149.165.156.34/ (Please ping me if you need the credentials to test)
