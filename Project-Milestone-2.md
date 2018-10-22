@@ -17,7 +17,7 @@ This can be tested at the following link.
 http://149.165.156.34/ (Please ping me if you need the credentials to test)
 
 “ExperimentFiles” folder points to the external drive storage
-
+![External Drive ](https://github.com/airavata-courses/airavata-nextcoud/blob/karan_develop/nextcloudexternaldrive.png)
 
 ### Ui for the client end to pre-stage and pre-upload the input files.
 
