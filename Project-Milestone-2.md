@@ -32,8 +32,7 @@ To test the client it needs the running airavata server, and we are in the proce
 
 In the mean-while, please follow the following video that represents the changes using the client side changes.
 
-https://drive.google.com/file/d/1IuPJorC24YQdgI6Akdv6tC-3akAY0nXg/view?usp=sharing
-
+https://drive.google.com/file/d/1evaVBl83yCOV9j6oNI_e3Qa5PW8DYffv/view?usp=sharing
 
 
 
