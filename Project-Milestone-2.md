@@ -3,6 +3,8 @@
 ### Pre-data Staging
 The pre-data staging has been achieved using the nextcloud from the client end. The approach followed was to pick up the file from the nextcloud list of the files from the UI and  register the remote path instead of the local path in the seagrid-rich client using the nextcloud APIs that were developed for this client.
 
+The WebDAV adapter handles the flow of the output files from the backend in Airavata.
+
 #### Flow Diagram 
 ![Data Flow Diagram](https://github.com/airavata-courses/airavata-nextcoud/blob/karan_develop/dataflowdigram.png)
 
@@ -33,6 +35,5 @@ To test the client it needs the running airavata server, and we are in the proce
 In the mean-while, please follow the following video that represents the changes using the client side changes.
 
 https://drive.google.com/file/d/1evaVBl83yCOV9j6oNI_e3Qa5PW8DYffv/view?usp=sharing
-
 
 
