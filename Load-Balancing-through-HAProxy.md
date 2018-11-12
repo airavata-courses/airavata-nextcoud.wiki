@@ -63,3 +63,13 @@ Once the haproxy server is up, then haproxy is ready to provide the load balanci
                             129.114.16.153 -- client  
        129.114.16.169:8912--  
 
+**Once HAProxy is up and running, then we need to add the HAProxy server ip address to the nexcloud's trusted domain**  
+
+We can achieve this by modifying the file--> $ nextcloud/config/config.php:  
+ **'trusted_domains' =>**  
+  **array (**  
+    **0 => '192.168.0.29',**  
+    **1 => 'cloud.example.com',**  
+  **),**  
+
+
