@@ -1,0 +1,1 @@
+Process to load balance using High Availability Proxy server (HAProxy) 
