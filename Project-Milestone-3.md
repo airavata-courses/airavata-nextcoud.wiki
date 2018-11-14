@@ -5,7 +5,13 @@
 
 ### HA Proxy Load Balancer:
 
-We have achieved the load balancing of the nextcloud application servers using the HA Proxy. HA Proxy load balancer is configured in the instance 129.114.104.251. The steps to configure the HA proxy has been mentioned in the wiki https://github.com/airavata-courses/airavata-nextcoud/wiki/Load-Balancing-through-HAProxy
+We have achieved the load balancing of the nextcloud application servers using the HA Proxy. HA Proxy load balancer is configured in the instance 129.114.104.251. The steps to configure the HA proxy has been mentioned in the wiki :  
+https://github.com/airavata-courses/airavata-nextcoud/wiki/Load-Balancing-through-HAProxy
 
-The statistics of the two load balanced Nextcloud instances  can be viewed at the url:
+The statistics of the two load balanced Nextcloud instances  can be viewed at the url: \
+http://129.114.104.251:9000/haproxy_stats
+
+### HA Proxy Statastics when the two instances are up:
+
+### HA Proxy Statastics when one of the instance is down:
 
