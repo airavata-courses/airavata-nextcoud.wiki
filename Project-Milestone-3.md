@@ -26,5 +26,11 @@ Since the file servers will be stateful and the files which are updated need to 
 The configuration files can be found at the following link: \
 https://github.com/airavata-courses/airavata-nextcoud/tree/karan_develop/Lsyncd%20Configuration%20Files
 
+## Database Server Synchronization
+The Mysql databases are in sync using the cronjob. The cronjob utilizes the OCC:Scan command of nextcloud, and enables the synchronization of the databases from the backend.
+
+## Authentication 
+The authentication between the servers is in sync using the app built for the nextcloud at the following link:
+https://github.com/karankotz/airavata-nextcloud-app
 
 **Automated the deployment of nextcloud instances:**  
