@@ -15,3 +15,6 @@ http://129.114.104.251:9000/haproxy_stats
 
 ### HA Proxy Statastics when one of the instance is down:
 
+
+**Automated the deployment of nextcloud instances:**  
+
