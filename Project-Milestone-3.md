@@ -17,5 +17,7 @@ http://129.114.104.251:9000/haproxy_stats
 ### HA Proxy Statastics when one of the instance is down:
 ![](https://github.com/airavata-courses/airavata-nextcoud/blob/karan_develop/OneInstanceDown.png)
 
-**Automated the deployment of nextcloud instances:**  
+## File Server Synchronization 
+Since the file servers will be stateful and the files which are updated need to synchronized to the other instance of the nextcloud. The synchronized files also need to be updated in the database of the nextcloud. In order to achieve the file synchronization we have used the lsync daemon that will keep the two of the remote files in the sync.
 
+**Automated the deployment of nextcloud instances:**  
