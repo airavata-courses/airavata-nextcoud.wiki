@@ -34,3 +34,5 @@ The authentication between the servers is in sync using the app built for the ne
 https://github.com/karankotz/airavata-nextcloud-app
 
 **Automated the deployment of nextcloud instances:**  
+
+https://github.com/airavata-courses/airavata-nextcoud/wiki/Automation-of-deployment-of-nextcloud-server
