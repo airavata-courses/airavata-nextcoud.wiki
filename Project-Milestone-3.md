@@ -12,9 +12,10 @@ The statistics of the two load balanced Nextcloud instances  can be viewed at th
 http://129.114.104.251:9000/haproxy_stats
 
 ### HA Proxy Statastics when the two instances are up:
+![](https://github.com/airavata-courses/airavata-nextcoud/blob/karan_develop/InstancesUp.png)
 
 ### HA Proxy Statastics when one of the instance is down:
-
+![](https://github.com/airavata-courses/airavata-nextcoud/blob/karan_develop/OneInstanceDown.png)
 
 **Automated the deployment of nextcloud instances:**  
 
