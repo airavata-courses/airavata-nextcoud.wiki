@@ -23,6 +23,8 @@ http://129.114.104.251:8080
 
 ## File Server Synchronization 
 Since the file servers will be stateful and the files which are updated need to synchronized to the other instance of the nextcloud. The synchronized files also need to be updated in the database of the nextcloud. In order to achieve the file synchronization we have used the lsync daemon that will keep the two of the remote files in the sync.
-The configuration files can be found at the following link:
+The configuration files can be found at the following link: \
+https://github.com/airavata-courses/airavata-nextcoud/tree/karan_develop/Lsyncd%20Configuration%20Files
+
 
 **Automated the deployment of nextcloud instances:**  
