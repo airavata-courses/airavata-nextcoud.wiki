@@ -72,3 +72,6 @@ http://ipaddress
 
 admin
 netcloudadmin
+  
+**Ansible Script:**  
+https://github.com/airavata-courses/airavata-nextcoud/blob/prashant_develop/dev-tools/ansible/roles/nextcloud/tasks/main.yml
