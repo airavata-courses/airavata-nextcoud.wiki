@@ -1,13 +1,15 @@
 # Nextcloud Deployment on Kubernetes using KubeNow and Openstack
 
 ### KubeNow Architecture (Kubernetes Cluster)
+![](https://github.com/airavata-courses/airavata-nextcoud/blob/develop/Project4_Screens/KubeNow_Architecture.png)
 
-
-### Deployment Architecture 
-
+### Nextcloud Deployment Architecture 
+![](https://github.com/airavata-courses/airavata-nextcoud/blob/develop/Project4_Screens/Nextcloud%20Kubernetes.png)
 
 ### Kubernetes Dashboard 
+
 The kubernetes dashboard is running at the following URL:
+http://129.114.16.143:8001/api/v1/namespaces/kube-system/services/https:kubernetes-dashboard:/proxy/#!/role?namespace=default
 
 ### Nextcloud URL deployed in the kubernetes 
 
