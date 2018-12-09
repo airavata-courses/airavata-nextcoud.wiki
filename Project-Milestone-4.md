@@ -39,6 +39,9 @@ Go to the directory next-chart and run the following command(prior to this the K
 
 `helm install --name nextchart—set domain=129.114.16.143.nip.io nextchart`
 
+
+### Steps to Install and deploy the MySQL on the Kubernetes Cluster 
+
 The MySQL can be deployed using files at the following link:
 https://github.com/airavata-courses/airavata-nextcoud/tree/develop/mysql_basic
 
@@ -47,8 +50,6 @@ The files can be run with kubectl command
 `kubectl create -f <FileName1.yaml>` 
 
 `kubectl create -f <FileName2.yaml>`
-
-### Steps to Install and deploy the MySQL on the Kubernetes Cluster 
 
 
 ### References
