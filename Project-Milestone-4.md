@@ -50,7 +50,3 @@ The files can be run with kubectl command
 `kubectl create -f <FileName1.yaml>` 
 
 `kubectl create -f <FileName2.yaml>`
-
-
-### References
-
