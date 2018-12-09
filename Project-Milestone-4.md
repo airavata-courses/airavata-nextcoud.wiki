@@ -32,7 +32,24 @@ https://www.youtube.com/watch?v=u0GwS_QoijY
 
 ### Steps to Install the Helm Chart for the nextcloud on the kubernetes Cluster
 
+Git clone the chart at the link:
+https://github.com/airavata-courses/airavata-nextcoud/tree/develop/next-chart/nextchart
+
+Go to the directory next-chart and run the following command(prior to this the Kubenow cluster is setup as the ingress controller is mapping the host name to the domain of the kubenow cluster).
+
+`helm install --name nextchart—set domain=129.114.16.143.nip.io nextchart`
+
+The MySQL can be deployed using files at the following link:
+https://github.com/airavata-courses/airavata-nextcoud/tree/develop/mysql_basic
+
+The files can be run with kubectl command 
+
+`kubectl create -f <FileName1.yaml>` 
+
+`kubectl create -f <FileName2.yaml>`
+
 ### Steps to Install and deploy the MySQL on the Kubernetes Cluster 
+
 
 ### References
 
