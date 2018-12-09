@@ -27,6 +27,8 @@ https://www.youtube.com/watch?v=u0GwS_QoijY
 
 #### Kubernetes Cluster running on the TACC
 
+![](https://github.com/airavata-courses/airavata-nextcoud/blob/develop/Project4_Screens/KubeNow.png)
+
 
 ### Steps to Install the Helm Chart for the nextcloud on the kubernetes Cluster
 
