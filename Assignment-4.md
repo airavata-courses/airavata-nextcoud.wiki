@@ -22,7 +22,7 @@ Project 1 and 2 are related to the airavata and these were implemented locally a
 
 Project 3 and 4 are running on the jetstream instances and can be tested at the following direction links:
 - Nextcloud with the HA PRoxy deployment \   
-  https://github.com/airavata-courses/airavata-nextcoud/wiki/Project-Milestone-3#ha-proxy-load-balancer
+https://github.com/airavata-courses/airavata-nextcoud/wiki/Project-Milestone-3#ha-proxy-load-balancer
 
 - Nextcloud on the Kubernetes deployment \
 https://github.com/airavata-courses/airavata-nextcoud/wiki/Assignment-4#kubernetes-dashboard
