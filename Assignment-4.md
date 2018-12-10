@@ -116,3 +116,7 @@ The files can be run with kubectl command
 `kubectl create -f <FileName1.yaml>` 
 
 `kubectl create -f <FileName2.yaml>`
+
+### Install Kubernetes cluster using kubeadm in Jetstream CentOS instance  
+
+https://github.com/airavata-courses/airavata-nextcoud/wiki/Install-Kubernetes-cluster-using-kubeadm-in-Jetstream-CentOS-instance
