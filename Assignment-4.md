@@ -45,7 +45,19 @@ https://github.com/airavata-courses/airavata-nextcoud/wiki/Assignment-4#steps-to
 ### Evolution of the System throughout the Project 
 1> the project is a continuation to Integrate NextCloud for Apache Airavata's Data Transfer Use Cases at link https://github.com/karankotz/Apache-airavata-nextcloud-/wiki
 
-2> At the project ideation phase we focussed to derive the methodology to implement the pre-data staging of the files for the chemistry users who are running the experiments using the client applications (which utilize the apache airavata framework in the backend). The methodology leading to the implementation of the pre-upload and association of the files during the experiment creation.  
+2> At the project ideation phase we focussed to derive the methodology to implement the pre-data staging of the files for the chemistry users who are running the experiments using the client applications (which utilize the apache airavata framework in the backend). The project ideation gave us an idea on how to proceed with the project accordingly. The details are at the link https://github.com/airavata-courses/airavata-nextcoud/wiki/Project-Ideation
+
+3> The methodology of the project ideation phase lead to the implementation of the pre-upload and association of the files during the experiment creation in the project milestone 1 and 2. The Seagrid-rich client of Apache was
+used in order to derive the proof of concept and achieve the pre-data staging in the project milestone 1 and 2. The external drive addition was also successfully implemented in the nextcloud.
+The details have been documented at the links 
+
+https://github.com/airavata-courses/airavata-nextcoud/wiki/Project-Milestone-1
+
+https://github.com/airavata-courses/airavata-nextcoud/wiki/Project-Milestone-2
+
+4> In the project milestone 3 and 4 we shifted the focus on the nextcloud and tried to evaluate the load balancing and scaling of the nextcloud instances. In the project milestone 3 we introduced the HA-Proxy load balancer. We were able to acheive the load balancing using the HA-Proxy for the two of the nextcloud instances. We have used the cron jobs implementing the lsync and rsync to sync the database and files in the nextcloud backend.
+
+5> 
 
 ### KubeNow Architecture (Kubernetes Cluster)
 ![](https://github.com/airavata-courses/airavata-nextcoud/blob/develop/Project4_Screens/KubeNow_Architecture.png)
