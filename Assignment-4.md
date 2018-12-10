@@ -123,4 +123,4 @@ https://github.com/airavata-courses/airavata-nextcoud/wiki/Install-Kubernetes-cl
 
 ### Kubernetes Cluster with Nextcloud, Postgres and Nginx pods running
 
-https://github.com/airavata-courses/airavata-nextcoud/wiki/Kubernetes-Cluster-with-Nextcloud,-Postgres-and-Nginx-pods-running.
+https://github.com/airavata-courses/airavata-nextcoud/wiki/Kubernetes-Cluster-with-Nextcloud,-Postgres-and-Nginx-pods-running
