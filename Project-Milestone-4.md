@@ -7,6 +7,9 @@ The system integrates nextcloud and evaluates the nextcloud as the primary stora
 ### Final Architecture 
 ![](https://github.com/airavata-courses/airavata-nextcoud/blob/develop/Project4_Screens/Final_Architecture.png)
 
+### Final Architecture Description 
+
+
 ### KubeNow Architecture (Kubernetes Cluster)
 ![](https://github.com/airavata-courses/airavata-nextcoud/blob/develop/Project4_Screens/KubeNow_Architecture.png)
 
