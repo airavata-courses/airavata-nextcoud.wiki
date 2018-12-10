@@ -42,7 +42,10 @@ https://github.com/airavata-courses/airavata-nextcoud/wiki/Assignment-4#steps-to
 
 https://github.com/airavata-courses/airavata-nextcoud/wiki/Assignment-4#steps-to-install-and-deploy-the-mysql-on-the-kubernetes-cluster
 
-### Evolution of the System throught the Project 
+### Evolution of the System throughout the Project 
+1> the project is a continuation to Integrate NextCloud for Apache Airavata's Data Transfer Use Cases at link https://github.com/karankotz/Apache-airavata-nextcloud-/wiki
+
+2> At the project ideation phase we focussed to derive the methodology to implement the pre-data staging of the files for the chemistry users who are running the experiments using the client applications (which utilize the apache airavata framework in the backend). The methodology leading to the implementation of the pre-upload and association of the files during the experiment creation.  
 
 ### KubeNow Architecture (Kubernetes Cluster)
 ![](https://github.com/airavata-courses/airavata-nextcoud/blob/develop/Project4_Screens/KubeNow_Architecture.png)
