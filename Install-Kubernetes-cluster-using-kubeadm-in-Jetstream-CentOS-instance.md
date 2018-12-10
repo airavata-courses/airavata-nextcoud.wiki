@@ -16,8 +16,8 @@ Perform all the commands as root user unless otherwise specified
 So that we can talk to each of the nodes in the cluster
 ```
 cat >>/etc/hosts<<EOF
-172.42.42.100 kmaster.example.com kmaster
-172.42.42.101 kworker.example.com kworker
+149.165.156.133 kmaster.example.com kmaster
+149.165.157.53  kslave.example.com  kslave
 EOF
 ```
 ##### Install, enable and start docker service
