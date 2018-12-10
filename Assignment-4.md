@@ -21,10 +21,10 @@ In the project 3 and 4 we have focussed on working towards the nextcloud. As we 
 Project 1 and 2 are related to the airavata and these were implemented locally and we have uploaded the relevant videos that describe project 1 and 2. If the airavata is set-up from the nextcloud branch of the Airavata at the local fork (https://github.com/karankotz/airavata/tree/nextcloud) the changes can be successfully tested 
 
 Project 3 and 4 are running on the jetstream instances and can be tested at the following direction links:
-- Nextcloud with the HA PRoxy deployment \   
+- Nextcloud with the HA PRoxy deployment    
 https://github.com/airavata-courses/airavata-nextcoud/wiki/Project-Milestone-3#ha-proxy-load-balancer
 
-- Nextcloud on the Kubernetes deployment \
+- Nextcloud on the Kubernetes deployment 
 https://github.com/airavata-courses/airavata-nextcoud/wiki/Assignment-4#kubernetes-dashboard
 
 https://github.com/airavata-courses/airavata-nextcoud/wiki/Assignment-4#nextcloud-url-deployed-in-the-kubernetes
