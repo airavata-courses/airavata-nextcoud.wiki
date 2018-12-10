@@ -24,7 +24,8 @@ External drive testing Wiki Link
 
 https://github.com/airavata-courses/airavata-nextcoud/wiki/Project-Milestone-2#addition-of-the-external-drive-via-sftp-in-nextcloud
 
-Project 3 and 4 are running on the jetstream instances and can be tested at the following direction links:
+Project 3 and 4 are running on the jetstream instances and can be tested at the following links:
+
 - Nextcloud with the HA PRoxy deployment    
 
 https://github.com/airavata-courses/airavata-nextcoud/wiki/Project-Milestone-3#ha-proxy-load-balancer
