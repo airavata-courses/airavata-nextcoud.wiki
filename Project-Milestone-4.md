@@ -8,7 +8,7 @@ The system integrates nextcloud and evaluates the nextcloud as the primary stora
 ![](https://github.com/airavata-courses/airavata-nextcoud/blob/develop/Project4_Screens/Final_Architecture.png)
 
 ### Final Architecture Description 
-
+The final architecture as shown represents the methadology that can be selected to connect with the client and the Airavata server. The methadology
 
 ### KubeNow Architecture (Kubernetes Cluster)
 ![](https://github.com/airavata-courses/airavata-nextcoud/blob/develop/Project4_Screens/KubeNow_Architecture.png)
