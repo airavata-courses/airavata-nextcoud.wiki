@@ -15,7 +15,7 @@ The final architecture as shown represents the methodology(projects 3 and 4) tha
 ### Overall Implementation Details 
 At the project 1 and 2 we tried to implement the pre-datastaging of the files at the client end with the Apache Airavata server. The option to upload a new file before the experiment creation was implemented in the project 1 and the users can upload a big file and associate it during the experiment creation time and the same file will be picked up by the airavata during the experiment creation. The addition of the external drive was also implemented in the nextcloud, this will be helpful if used in the Apache Airavata, as a jetstream instance can be used as the external storage and the further details can be found in the Project Milestone 1 and 2 wiki links.
 
-In the project 3 and 4 we have focussed on working towards the nextcloud. As we need to scale the nextcloud instances and increase the distribute the load accordingly. the  
+In the project 3 and 4 we have focussed on working towards the nextcloud. As we needed to scale the nextcloud instances and distribute the load accordingly. In the project 4 we utilized the HA Proxy load balancer. The manual synchronization of the files in the nextcloud between the two instances was acheived using the LSYNC and RSYNC. The cron jobs where sceheduled to sysnchronize the database utilizing the OCC scan command of the nextcloud. 
 
 
 ### KubeNow Architecture (Kubernetes Cluster)
@@ -57,7 +57,6 @@ Go to the directory next-chart and run the following command(prior to this the K
 The helm package manager also needs to be installed before running this command.
 
 `helm install --name nextchart --set domain=129.114.16.143.nip.io nextchart`
-
 
 ### Steps to Install and deploy the MySQL on the Kubernetes Cluster 
 
