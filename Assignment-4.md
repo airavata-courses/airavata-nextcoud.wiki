@@ -25,14 +25,16 @@ Project 3 and 4 are running on the jetstream instances and can be tested at the 
   https://github.com/airavata-courses/airavata-nextcoud/wiki/Project-Milestone-3#ha-proxy-load-balancer
 
 - Nextcloud on the Kubernetes deployment\
-  https://github.com/airavata-courses/airavata-nextcoud/wiki/Assignment-4/_edit#kubernetes-dashboard
-
-  https://github.com/airavata-courses/airavata-nextcoud/wiki/Assignment-4/_edit#nextcloud-url-deployed-in-the- kubernetes
   
- https://github.com/airavata-courses/airavata-nextcoud/wiki/Assignment-4/_edit#steps-to-install-the-helm-chart-for-the-nextcloud-on-the-kubernetes-cluster
+https://github.com/airavata-courses/airavata-nextcoud/wiki/Assignment-4#kubernetes-dashboard
 
- https://github.com/airavata-courses/airavata-nextcoud/wiki/Assignment-4/_edit#steps-to-install-and-deploy-the-mysql-on-the-kubernetes-cluster
+https://github.com/airavata-courses/airavata-nextcoud/wiki/Assignment-4#nextcloud-url-deployed-in-the-kubernetes
 
+https://github.com/airavata-courses/airavata-nextcoud/wiki/Assignment-4#steps-to-deploy-the-kubernetes-on-the-kubenow
+
+https://github.com/airavata-courses/airavata-nextcoud/wiki/Assignment-4#steps-to-install-the-helm-chart-for-the-nextcloud-on-the-kubernetes-cluster
+
+https://github.com/airavata-courses/airavata-nextcoud/wiki/Assignment-4#steps-to-install-and-deploy-the-mysql-on-the-kubernetes-cluster
 
 ### KubeNow Architecture (Kubernetes Cluster)
 ![](https://github.com/airavata-courses/airavata-nextcoud/blob/develop/Project4_Screens/KubeNow_Architecture.png)
