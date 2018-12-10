@@ -6,8 +6,8 @@ This documentation guides you in setting up a cluster with one master node and o
 ## Assumptions
 |Role|FQDN|IP|OS|RAM|CPU|
 |----|----|----|----|----|----|
-|Master|kmaster.example.com|172.42.42.100|CentOS 7|2G or more|>2|
-|Worker|kworker.example.com|172.42.42.101|CentOS 7|1G or more|>1|
+|Master|kmaster.example.com|149.165.156.133|CentOS 7|2G or more|>2|
+|Slave|kslave.example.com|149.165.157.53|CentOS 7|1G or more|>1|
 
 ## On both Kmaster and Kworker
 Perform all the commands as root user unless otherwise specified
