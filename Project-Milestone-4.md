@@ -1,4 +1,6 @@
-# Nextcloud Deployment on Kubernetes using KubeNow and Openstack
+# Final Report and Nextcloud Deployment on Kubernetes using KubeNow and Openstack
+### Final Architecture 
+![](https://github.com/airavata-courses/airavata-nextcoud/blob/develop/Project4_Screens/Final_Architecture.png)
 
 ### KubeNow Architecture (Kubernetes Cluster)
 ![](https://github.com/airavata-courses/airavata-nextcoud/blob/develop/Project4_Screens/KubeNow_Architecture.png)
