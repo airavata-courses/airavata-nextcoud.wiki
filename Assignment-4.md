@@ -18,7 +18,11 @@ At the project 1 and 2 we tried to implement the pre-datastaging of the files at
 In the project 3 and 4 we have focussed on working towards the nextcloud. As we needed to scale the nextcloud instances and distribute the load accordingly. In the project 4 we utilized the HA Proxy load balancer. The manual synchronization of the files in the nextcloud between the two instances was acheived using the LSYNC and RSYNC. The cron jobs where sceheduled to sysnchronize the database utilizing the OCC scan command of the nextcloud. 
 
 ### Testing and Deployment 
-Project 1 and 2 are related to the airavata and these were implemented locally and we have uploaded the relevant videos that describe project 1 and 2. If the airavata is set-up from the nextcloud branch of the Airavata at the local fork (https://github.com/karankotz/airavata/tree/nextcloud) the changes can be successfully tested 
+Project 1 and 2 are related to the airavata and these were implemented locally and we have uploaded the relevant videos that describe project 1 and 2. If the airavata is set-up from the nextcloud branch of the Airavata at the local fork (https://github.com/karankotz/airavata/tree/nextcloud) the changes can be successfully tested
+
+External drive testing Wiki Link
+
+https://github.com/airavata-courses/airavata-nextcoud/wiki/Project-Milestone-2#addition-of-the-external-drive-via-sftp-in-nextcloud
 
 Project 3 and 4 are running on the jetstream instances and can be tested at the following direction links:
 - Nextcloud with the HA PRoxy deployment    
