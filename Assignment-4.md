@@ -55,9 +55,12 @@ https://github.com/airavata-courses/airavata-nextcoud/wiki/Project-Milestone-1
 
 https://github.com/airavata-courses/airavata-nextcoud/wiki/Project-Milestone-2
 
-4> In the project milestone 3 and 4 we shifted the focus on the nextcloud and tried to evaluate the load balancing and scaling of the nextcloud instances. In the project milestone 3 we introduced the HA-Proxy load balancer. We were able to acheive the load balancing using the HA-Proxy for the two of the nextcloud instances. We have used the cron jobs implementing the lsync and rsync to sync the database and files in the nextcloud backend.
+4> In the project milestone 3 and 4 we shifted the focus on the nextcloud and tried to evaluate the load balancing and scaling of the nextcloud instances. 
 
-5> 
+5> In the project milestone 3 we introduced the HA-Proxy load balancer. We were able to acheive the load balancing using the HA-Proxy for the two of the nextcloud instances. We have used the cron jobs implementing the lsync and rsync to sync the database and files in the nextcloud backend.
+
+6> In the project milestone 4 we introduced the Kubernetes in our project. The kubernetes cluster was deployed in the openstack using Kubenow. A helm chart was developed for the nextcloud and the chart was used to deploy nextcloud on the kubernetes. The nextcloud url has been exposed using an ingress load balancer in the kubernetes.
+The details have also been documented in this page starting at the link 
 
 ### KubeNow Architecture (Kubernetes Cluster)
 ![](https://github.com/airavata-courses/airavata-nextcoud/blob/develop/Project4_Screens/KubeNow_Architecture.png)
