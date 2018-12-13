@@ -1,5 +1,5 @@
 # Install Kubernetes Cluster using kubeadm
-Follow this documentation to set up a Kubernetes cluster on __CentOS 7__ Virtual machines.
+Follow this documentation to set up a Kubernetes cluster on __Ubuntu__ Virtual machines.
 
 This documentation guides you in setting up a cluster with one master node and one worker node.
 
@@ -27,9 +27,9 @@ Use the Docker repository to install docker.
 
 Install docker if not already installed:
   
-yum install -y -q yum-utils device-mapper-persistent-data lvm2 > /dev/null 2>&1
-yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo > /dev/null 2>&1
-yum install -y -q docker-ce >/dev/null 2>&1
+# sudo su
+# apt-get update 
+# apt-get install -y docker.io
 
 systemctl enable docker
 systemctl start docker
@@ -58,22 +58,18 @@ EOF
 sysctl --system
 ```
 ### Kubernetes Setup
-##### Add yum repository
+##### Add repository
 ```
-cat >>/etc/yum.repos.d/kubernetes.repo<<EOF
-[kubernetes]
-name=Kubernetes
-baseurl=https://packages.cloud.google.com/yum/repos/kubernetes-el7-x86_64
-enabled=1
-gpgcheck=1
-repo_gpgcheck=1
-gpgkey=https://packages.cloud.google.com/yum/doc/yum-key.gpg
-        https://packages.cloud.google.com/yum/doc/rpm-package-key.gpg
+# apt-get update && apt-get install -y apt-transport-https curl
+# curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | apt-key add -
+# cat <<EOF >/etc/apt/sources.list.d/kubernetes.list
+deb http://apt.kubernetes.io/ kubernetes-xenial main
 EOF
+# apt-get update
 ```
 ##### Install Kubernetes
 ```
-yum install -y kubeadm kubelet kubectl
+# apt-get install -y kubelet kubeadm kubectl 
 ```
 ##### Enable and Start kubelet service
 ```
@@ -83,7 +79,7 @@ systemctl start kubelet
 ## On kmaster
 ##### Initialize Kubernetes Cluster
 ```
-kubeadm init --apiserver-advertise-address=172.42.42.100 --pod-network-cidr=10.244.0.0/16
+kubeadm init --apiserver-advertise-address=172.42.42.100 --pod-network-cidr=192.168.0.0/16
 ```
 ##### Copy kube config
 To be able to use kubectl command to connect and interact with the cluster, the user needs kube config file.
@@ -94,10 +90,10 @@ In my case, the user account is prashant
   sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
   sudo chown $(id -u):$(id -g) $HOME/.kube/config
 ```
-##### Deploy flannel network
+##### Deploy Calico network
 This has to be done as the user in the above step (in my case it is __prashant__)
 ```
-kubectl apply -f https://raw.githubusercontent.com/coreos/flannel/master/Documentation/kube-flannel.yml
+$ kubectl apply -f https://docs.projectcalico.org/v3.0/getting-started/kubernetes/installation/hosted/kubeadm/1.7/calico.yaml
 ```
 ##### Cluster join command
 ```
