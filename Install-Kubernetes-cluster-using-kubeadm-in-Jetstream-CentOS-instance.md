@@ -22,7 +22,7 @@ EOF
 ```
 ##### Install, enable and start docker service
 Use the Docker repository to install docker.
-> If you use docker from CentOS OS repository, the docker version might be old to work with Kubernetes v1.13.0 and above
+> If you use docker from Ubuntu OS repository, the docker version might be old to work with Kubernetes v1.13.0 and above
 ```  
 
 Install docker if not already installed:
