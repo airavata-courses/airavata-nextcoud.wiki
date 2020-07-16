@@ -20,7 +20,7 @@
 
 ## Jenkins 
 * The jenkins has been integrated with the master and development branch of this project and \
-  is running at the instance http://149.165.157.194:8081 (Please email if you need the credentials at karankotz@gmail.com / prashantmodak@gmail.com / prkumoda@iu.edu)
+  is running at the instance http://149.165.157.194:8081 (Please email if you need the credentials at karankotz@gmail.com / prashant.kr.mod@gmail.com / prkumoda@iu.edu)
 
 ![](https://github.com/airavata-courses/airavata-nextcoud/blob/projectMilestone1/screenshots/Jenkins_Test_Develop_Branch.PNG)
 
